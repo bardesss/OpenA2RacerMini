@@ -44,8 +44,8 @@ the SD card. Installation instructions follow with the first release.
 
 ## Project documents
 
-- [Design](docs/superpowers/specs/2026-10-25-openA2RacerMini-design.md)
-- [Implementation plan](docs/superpowers/plans/2026-10-25-openA2RacerMini.md)
+- [Design](docs/personal/superpowers/specs/2026-10-25-openA2RacerMini-design.md)
+- [Implementation plan](docs/personal/superpowers/plans/2026-10-25-openA2RacerMini.md)
 
 ## Relationship to OpenA2
 

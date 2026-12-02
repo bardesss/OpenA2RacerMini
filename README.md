@@ -44,8 +44,8 @@ the SD card. Installation instructions follow with the first release.
 
 ## Project documents
 
-- [Design](docs/personal/superpowers/specs/2026-10-25-openA2RacerMini-design.md)
-- [Implementation plan](docs/personal/superpowers/plans/2026-10-25-openA2RacerMini.md)
+The design and the implementation plan are personal working documents, kept locally under
+`docs/personal/` and not part of this repository.
 
 ## Relationship to OpenA2
 
